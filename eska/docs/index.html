@@ -1638,7 +1638,7 @@ cache
       <li>Сверните обычное дерево файлов, <strong>Структуру</strong> и <strong>Временную шкалу</strong> нажатием на заголовки.</li>
       <li>Раскройте ESKA и нужный раздел метаданных. Если подключения нет, выполните команду <strong>Выбрать проект и подключиться</strong>.</li>
      </ol>
-     <p>Вся серия записана на двух копиях «Демонстрационного приложения» 2.0.0.21 платформы 8.5.4.2072. В каждом ролике сначала показан интерфейс «Такси», затем «Воздушный».</p>
+     <p>Ролики сняты на открытых демоконфигурациях. В архивной серии на «Демонстрационном приложении» 2.0.0.21 (платформа 8.5.4.2072) «Такси» и «Воздушный» показаны по очереди. Новые записи на «Демо торговля» показывают отдельные сценарии; порядок действий и интерфейсы указаны под каждым видео.</p>
 <figure class="doc-screenshot demo-figure" id="demo-setup">
   <video class="demo-video" controls muted playsinline preload="none" width="1248" height="802" poster="../../assets/demos/2026-11-26/explorer-setup.webp" aria-label="Настроить панель Explorer" aria-describedby="demo-setup-caption">
     <source src="../../assets/demos/2026-11-26/explorer-setup.mp4" type="video/mp4">
@@ -1992,6 +1992,14 @@ Unsaved BSL сам по себе не меняет Git-статус. Без вс
   </video>
   <figcaption id="demo-scm-caption">В панели Git выберите изменения модулей объектов справочников «Контрагенты» и «Товары». В сравнении виден исходник выбранного объекта. Сначала «Такси», с 0:11 — «Воздушный». <a href="../../assets/demos/2026-11-26/explorer-scm.mp4">MP4 без звука, 20 с</a>.</figcaption>
 </figure>
+<p><strong>Предварительная сборка.</strong> Ролик ниже показывает визуальное сравнение форм в версии Explorer и ESKA, которая ещё не выпущена. В этой сборке по умолчанию используется встроенный Git VS Code; панели ESKA показывают его данные в обозначениях 1С. Не все экранные действия из ролика доступны в опубликованном расширении.</p>
+<figure class="doc-screenshot demo-figure" id="demo-form-diff">
+  <video class="demo-video" controls muted playsinline preload="none" width="1440" height="900" poster="../../assets/demos/2026-12-11/explorer-form-diff.webp" aria-label="Сравнить версии формы в Explorer" aria-describedby="demo-form-diff-caption">
+    <source src="../../assets/demos/2026-12-11/explorer-form-diff.mp4" type="video/mp4">
+    <a href="../../assets/demos/2026-12-11/explorer-form-diff.mp4">Сравнить версии формы в Explorer (MP4)</a>
+  </video>
+  <figcaption id="demo-form-diff-caption">На демоконфигурации «Демо торговля» откройте сравнение формы из «Изменений 1С». Посмотрите исходную и новую версии рядом, выберите изменение поля «Склад», отключите и включите метки. Откройте сравнение в отдельном окне и верните во вкладку. <a href="../../assets/demos/2026-12-11/explorer-form-diff.mp4">MP4 без звука, 22 с</a>.</figcaption>
+</figure>
 <h3 id="debug">Запуск и HTTP-отладка 1С</h3>
 <p>Откройте <strong>Настройки проекта → Настроить проект</strong> и заполните нужный профиль в <code>.eska/settings_local.toml</code>. В разделе <strong>Запуск и отладка → ESKA: запуск 1С</strong> доступны запуск клиента, обновление тестовой базы и подключение к <code>dbgs</code>. Команда <strong>Запустить 1С с отладкой</strong> запускает клиент, <strong>Подключиться к серверу отладки 1С</strong> подключается к работающей сессии. Во время отладки можно выбрать предмет и типы автоподключения.</p>
 <div class="table-wrap">
@@ -2025,6 +2033,7 @@ Unsaved BSL сам по себе не меняет Git-статус. Без вс
 </tr>
 </tbody>
 </table>
+<p>Архивная запись на платформе 1С 8.5.4.2072: фактическая реструктуризация тестовой базы через <code>eska-build apply</code>.</p>
 <figure class="doc-screenshot demo-figure" id="demo-apply">
   <video class="demo-video" controls muted playsinline preload="none" width="1280" height="720" poster="../../assets/demos/2026-11-26/eska-apply.webp" aria-label="Следить за реструктуризацией тестовой базы" aria-describedby="demo-apply-caption">
     <source src="../../assets/demos/2026-11-26/eska-apply.mp4" type="video/mp4">

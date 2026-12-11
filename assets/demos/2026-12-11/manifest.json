@@ -1,0 +1,39 @@
+{
+  "recorded": "2026-12-11",
+  "environment": {
+    "language": "ru"
+  },
+  "demos": [
+    {
+      "durationSeconds": 22.05,
+      "width": 1440,
+      "height": 900,
+      "audio": false,
+      "id": "form-diff",
+      "basename": "explorer-form-diff",
+      "title": "Сравнить версии формы в Explorer",
+      "description": "На демоконфигурации «Демо торговля» откройте сравнение формы из «Изменений 1С». Посмотрите исходную и новую версии рядом, выберите изменение поля «Склад», отключите и включите метки. Откройте сравнение в отдельном окне и верните во вкладку.",
+      "posterAtSeconds": 8,
+      "files": {
+        "mp4": {
+          "bytes": 443637,
+          "sha256": "e1fdb0e70cbb6ab076992bd3d99b95740438c45e1ac5ade36bc85732c9ad4b26"
+        },
+        "gif": {
+          "bytes": 1134986,
+          "sha256": "113ee1cf4d1162a0bc5c3f47421e14f7b9017930957a378ea23f413c616093bd"
+        },
+        "webp": {
+          "bytes": 60770,
+          "sha256": "94d683c0dcad283e50fe0e78bd7bf50a1173d10541d2fff7aa7c335dd53bcd3f"
+        }
+      },
+      "environment": {
+        "configuration": "Демо торговля",
+        "vscode": "1.147.0",
+        "buildChannel": "предварительная сборка",
+        "scmMode": "vscode"
+      }
+    }
+  ]
+}
