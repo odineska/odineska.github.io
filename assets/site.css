@@ -1821,12 +1821,11 @@ h3 {
   overflow-wrap: anywhere;
 }
 
-/* Silent demos keep their native aspect ratio and load only when played. */
+/* HTML video dimensions reserve the aspect ratio of each recording. */
 .demo-video {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1248 / 758;
   background: #1f1f1f;
 }
 
