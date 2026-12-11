@@ -1,0 +1,304 @@
+{
+  "recorded": "2026-12-11",
+  "environment": {
+    "language": "ru"
+  },
+  "demos": [
+    {
+      "durationSeconds": 22.05,
+      "width": 1440,
+      "height": 900,
+      "audio": false,
+      "id": "form-diff",
+      "basename": "explorer-form-diff",
+      "title": "Сравнить версии формы в Explorer",
+      "description": "Предрелизная сборка Explorer. На демоконфигурации «Демо торговля» откройте сравнение формы из «Изменений 1С». Посмотрите исходную и новую версии рядом, выберите изменение поля «Склад», отключите и включите метки. Откройте сравнение в отдельном окне и верните во вкладку.",
+      "posterAtSeconds": 8,
+      "environment": {
+        "configuration": "Демо торговля",
+        "language": "ru",
+        "editor": "VS Code 1.147.0",
+        "explorerCommit": "5e8804d",
+        "eskaCommit": "3f271ad",
+        "stage": "предрелизная сборка"
+      },
+      "files": {
+        "mp4": {
+          "bytes": 443637,
+          "sha256": "e1fdb0e70cbb6ab076992bd3d99b95740438c45e1ac5ade36bc85732c9ad4b26"
+        },
+        "gif": {
+          "bytes": 1134986,
+          "sha256": "113ee1cf4d1162a0bc5c3f47421e14f7b9017930957a378ea23f413c616093bd"
+        },
+        "webp": {
+          "bytes": 60770,
+          "sha256": "94d683c0dcad283e50fe0e78bd7bf50a1173d10541d2fff7aa7c335dd53bcd3f"
+        }
+      }
+    },
+    {
+      "durationSeconds": 11.05,
+      "width": 1440,
+      "height": 900,
+      "audio": false,
+      "id": "forms",
+      "basename": "explorer-forms",
+      "title": "Сравнить «Такси» и интерфейс 1С 8.5",
+      "description": "В редакторе формы «Заказ покупателя» на демоконфигурации «Демо торговля» нажмите «Сравнить интерфейсы». Слева — «Такси», справа — интерфейс 1С 8.5. Переключите тему 1С 8.5 на тёмную и вернитесь к форме.",
+      "posterAtSeconds": 8.05,
+      "environment": {
+        "configuration": "Демо торговля",
+        "language": "ru",
+        "editor": "VS Code 1.147.0",
+        "explorerCommit": "5e8804d",
+        "eskaCommit": "3f271ad"
+      },
+      "files": {
+        "mp4": {
+          "bytes": 138227,
+          "sha256": "35c1496ab5ee6017fae9dad45479af86f1775ecc78bbebacffb7d1a75467c61c"
+        },
+        "gif": {
+          "bytes": 415492,
+          "sha256": "a97de18824d86cd74eb4f03aa22eeb978a77068ce92170751c554a7724219efa"
+        },
+        "webp": {
+          "bytes": 54544,
+          "sha256": "6e6eb4bd76615c647d74d248d32392f69aaaf7771c72e3d4c56e6b4bc80052e2"
+        }
+      }
+    },
+    {
+      "durationSeconds": 8.05,
+      "width": 1440,
+      "height": 900,
+      "audio": false,
+      "id": "properties",
+      "basename": "explorer-properties",
+      "title": "Перейти от свойства к XML",
+      "description": "Откройте свойства справочника «Товары» и перейдите от «Синоним» к соответствующему блоку XML.",
+      "posterAtSeconds": 6.15,
+      "environment": {
+        "configuration": "Демо торговля",
+        "language": "ru",
+        "editor": "VS Code 1.147.0",
+        "explorerCommit": "5e8804d",
+        "eskaCommit": "3f271ad"
+      },
+      "files": {
+        "mp4": {
+          "bytes": 183616,
+          "sha256": "8a29adc1a207a20025802ab4db045d346e83e415c0932a44278012f91c4dc943"
+        },
+        "gif": {
+          "bytes": 417383,
+          "sha256": "6b8d73df8289cf4d0ad44d0e831e0ff84cb6583826fa058aca965647c0d4bf44"
+        },
+        "webp": {
+          "bytes": 80972,
+          "sha256": "e458ed2fa251470b02103f5edf8242858eef612d103f2a32f1dc9299c6ed6544"
+        }
+      }
+    },
+    {
+      "durationSeconds": 7.05,
+      "width": 1440,
+      "height": 900,
+      "audio": false,
+      "id": "standard-attributes",
+      "basename": "explorer-standard-attributes",
+      "title": "Посмотреть тип стандартного реквизита",
+      "description": "Раскройте стандартные реквизиты справочника «Товары». В свойствах «Пометка удаления» виден тип «Булево».",
+      "posterAtSeconds": 5.5,
+      "environment": {
+        "configuration": "Демо торговля",
+        "language": "ru",
+        "editor": "VS Code 1.147.0",
+        "explorerCommit": "5e8804d",
+        "eskaCommit": "3f271ad"
+      },
+      "files": {
+        "mp4": {
+          "bytes": 104351,
+          "sha256": "1efb1c4abe76faf3e09607815982cce8ecd82e290f7cf6a9c4bc319279cfda3d"
+        },
+        "gif": {
+          "bytes": 286820,
+          "sha256": "cfd5f04f9edbf2383f108982221a668cc88f2f6263410c7a83ac235b5afb1059"
+        },
+        "webp": {
+          "bytes": 36176,
+          "sha256": "825539b2cd395bb531f085276959c81525dbea29d70baca0f47b4337b097d06e"
+        }
+      }
+    },
+    {
+      "durationSeconds": 6.55,
+      "width": 1440,
+      "height": 900,
+      "audio": false,
+      "id": "form-edit",
+      "basename": "explorer-form-edit",
+      "title": "Изменить заголовок поля формы",
+      "description": "В форме «Заказ покупателя» измените заголовок поля «Склад» на «Склад отгрузки». Новый заголовок сразу виден в предпросмотре и автоматически сохраняется в XML.",
+      "posterAtSeconds": 5.25,
+      "environment": {
+        "configuration": "Демо торговля",
+        "language": "ru",
+        "editor": "VS Code 1.147.0",
+        "explorerCommit": "5e8804d",
+        "eskaCommit": "3f271ad"
+      },
+      "files": {
+        "mp4": {
+          "bytes": 96272,
+          "sha256": "8b0a9ab45e3c0de43ffd603c93af459b2e55ef5e9b462cca1b41bc6206cdb93f"
+        },
+        "gif": {
+          "bytes": 257623,
+          "sha256": "0f146145aa2405bdff2fe31c59034dd656956f1f6a978f23d84460d80f69df32"
+        },
+        "webp": {
+          "bytes": 47406,
+          "sha256": "7b99cd5c8dbf23e0f26c04ea17e837bef0a3503473ea0b2f8f7ef5f3f4534637"
+        }
+      }
+    },
+    {
+      "durationSeconds": 10.55,
+      "width": 1440,
+      "height": 900,
+      "audio": false,
+      "id": "query",
+      "basename": "explorer-query",
+      "title": "Добавить сортировку и сохранить запрос",
+      "description": "В конструкторе запроса из общего модуля «РаботаСЗаказами» добавьте сортировку по наименованию товаров, примените правку и сохраните её в BSL через Ctrl+S.",
+      "posterAtSeconds": 8.35,
+      "environment": {
+        "configuration": "Демо торговля",
+        "language": "ru",
+        "editor": "VS Code 1.147.0",
+        "explorerCommit": "5e8804d",
+        "eskaCommit": "3f271ad"
+      },
+      "files": {
+        "mp4": {
+          "bytes": 185997,
+          "sha256": "e4225282e74a521af7ec5a024bea168032e0eb2dfcfd14015431a2621148498e"
+        },
+        "gif": {
+          "bytes": 447087,
+          "sha256": "2ea08f66e2664ed6c83cd3e19a13e251e311b0856b968a2470d62d6fe1e964fc"
+        },
+        "webp": {
+          "bytes": 42110,
+          "sha256": "54d400e5a728167b4ae4109d4545582881e3b6dd746790b13bf451e2f52e282e"
+        }
+      }
+    },
+    {
+      "durationSeconds": 7.05,
+      "width": 1440,
+      "height": 900,
+      "audio": false,
+      "id": "setup",
+      "basename": "explorer-setup",
+      "title": "Подключить проект в Explorer",
+      "description": "Откройте папку с eska.toml, подключите проект ESKA из палитры команд и сверните обычное дерево файлов, чтобы освободить место для дерева 1С.",
+      "posterAtSeconds": 5.9,
+      "environment": {
+        "configuration": "Демонстрационное приложение",
+        "configurationVersion": "2.0.0.21",
+        "platform": "8.5.4.2072",
+        "language": "ru",
+        "editor": "VS Code 1.147.0",
+        "explorerCommit": "5e8804d",
+        "eskaCommit": "3f271ad"
+      },
+      "files": {
+        "mp4": {
+          "bytes": 166608,
+          "sha256": "346b27d1b3b5465fd4745f1402bd57e39aa439e78968b6202d8902ea7e57d56d"
+        },
+        "gif": {
+          "bytes": 387918,
+          "sha256": "0bafe8dd6033779769a4d93939c6927943dd6a0d1278277d2b4b57885069548b"
+        },
+        "webp": {
+          "bytes": 33428,
+          "sha256": "990260dc23820b5708489361081df3190b02eb926f2a575eb4ed26d0e19c5677"
+        }
+      }
+    },
+    {
+      "durationSeconds": 9.55,
+      "width": 1440,
+      "height": 900,
+      "audio": false,
+      "id": "tree",
+      "basename": "explorer-tree",
+      "title": "Открыть модуль объекта из дерева",
+      "description": "Раскройте «Справочники», затем «Товары» и «Модули». Откройте модуль объекта по имени, не разыскивая ObjectModule.bsl в файловом дереве.",
+      "posterAtSeconds": 8.2,
+      "environment": {
+        "configuration": "Демонстрационное приложение",
+        "configurationVersion": "2.0.0.21",
+        "platform": "8.5.4.2072",
+        "language": "ru",
+        "editor": "VS Code 1.147.0",
+        "explorerCommit": "5e8804d",
+        "eskaCommit": "3f271ad"
+      },
+      "files": {
+        "mp4": {
+          "bytes": 240933,
+          "sha256": "fa84b7b8ac391dffa9ac4d722a6af729b1004f6700416d66115c29f76d0fcb28"
+        },
+        "gif": {
+          "bytes": 608013,
+          "sha256": "1b55b0c4cf55a9a3ad8bc14f8a98452dcec6a2a3855c3b5f4701813b05ffaf10"
+        },
+        "webp": {
+          "bytes": 114380,
+          "sha256": "2ea6adbbffdaf842aca18f9aaf4ca1d80e3c7c10031660f9b3e5aace2daa3ef3"
+        }
+      }
+    },
+    {
+      "durationSeconds": 9.55,
+      "width": 1440,
+      "height": 900,
+      "audio": false,
+      "id": "scm",
+      "basename": "explorer-scm",
+      "title": "Открыть изменения и граф коммитов",
+      "description": "Предрелизная сборка Explorer в режиме vscode. Откройте изменения модулей «Контрагенты» и «Товары» по именам объектов 1С, затем откройте коммит в графе ESKA.",
+      "posterAtSeconds": 7.8,
+      "environment": {
+        "configuration": "Демонстрационное приложение",
+        "configurationVersion": "2.0.0.21",
+        "platform": "8.5.4.2072",
+        "language": "ru",
+        "editor": "VS Code 1.147.0",
+        "explorerCommit": "5e8804d",
+        "eskaCommit": "3f271ad",
+        "stage": "предрелизная сборка"
+      },
+      "files": {
+        "mp4": {
+          "bytes": 305445,
+          "sha256": "21c2b2ae64b6a94d725c693967ee491f97b454910615fc9fbed16cfb80c1ad6c"
+        },
+        "gif": {
+          "bytes": 774127,
+          "sha256": "4cd6358acc28e75431df8704ecf3beea9aea4541cc3a5f5487c4101a38921c32"
+        },
+        "webp": {
+          "bytes": 122254,
+          "sha256": "f43ba4a28ad1c12a8b80e3b1efd75ba9faae0c6732b4a1c01e776876b706b472"
+        }
+      }
+    }
+  ]
+}
